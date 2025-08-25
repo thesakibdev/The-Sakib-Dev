@@ -19,7 +19,7 @@ const About = () => {
         className=" flex flex-1 flex-col flexCenter lg:justify-start"
       >
         <h3 className="h3">
-          FrontEnd <span className="text-secondary">Web</span> Developer.
+          Full Stack <span className="text-secondary">Web</span> Developer.
         </h3>
         <p className="hidden sm:block text-center lg:text-start">
           {`I'm Sakib, a dedicated Full Stack Web Developer with a focus on the MERN stack (MongoDB, Express.js, React.js, Node.js). I enjoy transforming ideas into real-world web applications that are fast, scalable, and user-friendly. With expertise in modern technologies like Next.js, I help businesses and individuals achieve their digital goals.`}
@@ -30,8 +30,8 @@ const About = () => {
           <div className="hidden lg:flex flex-1 mt-8 gap-2">
             <div className="relative flex-1 px-4 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
               <h4 className="text-secondary font-extrabold text-2xl">
-                <CountUp start={100} end={150} duration={5} delay={1} />
-                K+
+                <CountUp start={80} end={100} duration={5} delay={1} />
+                +
                 <p className="uppercase text-[13px] font-bold leading-4 pt-2">
                   Happy Client
                 </p>
@@ -39,7 +39,7 @@ const About = () => {
             </div>
             <div className="relative flex-1 px-4 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
               <h4 className="text-secondary font-extrabold text-2xl">
-                <CountUp start={80} end={100} duration={5} delay={1} />+
+                <CountUp start={30} end={50} duration={5} delay={1} />+
                 <p className="uppercase text-[13px] font-bold leading-4 pt-2">
                   Project done
                 </p>
@@ -47,8 +47,8 @@ const About = () => {
             </div>
             <div className="relative flex-1 px-4 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
               <h4 className="text-secondary font-extrabold text-2xl">
-                <CountUp start={50} end={80} duration={5} delay={1} />
-                K+
+                <CountUp start={0} end={80} duration={5} delay={1} />
+                +
                 <p className="uppercase text-[13px] font-bold leading-4 pt-2">
                   Client reviews
                 </p>
@@ -56,7 +56,7 @@ const About = () => {
             </div>
             <div className="relative flex-1 px-4 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
               <h4 className="text-secondary font-extrabold text-2xl">
-                <CountUp start={0} end={2} duration={5} delay={1} />+
+                <CountUp start={0} end={3} duration={5} delay={1} />+
                 <p className="uppercase text-[13px] font-bold leading-4 pt-2">
                   Year experience
                 </p>

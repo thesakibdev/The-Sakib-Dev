@@ -406,26 +406,6 @@ const showcase = {
       teamSize: "Solo Developer",
       category: "Gallery",
     },
-    // {
-    //   images: [
-    //     {
-    //       url: "/ShowCase/TWC-Features-Section.png",
-    //     },
-    //     {
-    //       url: "/ShowCase/TWC-Pricing-Section.png",
-    //     },
-    //   ],
-    // },
-    // {
-    //   images: [
-    //     {
-    //       url: "/ShowCase/View-I-AM-—-Youtuber-Portfolio.png",
-    //     },
-    //     {
-    //       url: "/ShowCase/Web-Vcard.jpg",
-    //     },
-    //   ],
-    // },
   ],
 };
 
